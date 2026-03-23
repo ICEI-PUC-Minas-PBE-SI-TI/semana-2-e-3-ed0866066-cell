@@ -2,9 +2,10 @@
 
 ## Informações Gerais
 
-- Nome: 
-- Matrícula:
+- Nome: Eduardo Henrique Dias Santos 
+- Matrícula: 916918
 
 ## Print da tela da página criada (Curriculum Vitae)
 
-`<Coloque aqui o print da tela do Curriculum Vitae>`
+![Network](images/Capturar)
+![Hello](images/2)
